@@ -1,0 +1,232 @@
+AI OBJECT INSERTION PROMPTS
+Generated: 2026-10-08 18:48:17
+Base folder: C:\Users\user\Desktop\dataset
+Each prompt applies to all resolution versions listed under it.
+
+######################################################################
+# INDOOR  (10 images)
+######################################################################
+
+==== INDOOR_FIG_1 ====
+Scene: indoor
+Class: 67 (cell phone)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_1.jpg
+Prompt:
+  Add a cell phone to this indoor photo. Place it in the lower-right area of the image. The cell phone should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The cell phone must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_2 ====
+Scene: indoor
+Class: 69 (oven)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_2.jpg
+Prompt:
+  Add an oven to this indoor photo. Place it in the right side of the image. The oven should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The oven must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_3 ====
+Scene: indoor
+Class: 26 (handbag)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_3.jpg
+Prompt:
+  Add a handbag to this indoor photo. Place it in the foreground of the image. The handbag should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The handbag must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_4 ====
+Scene: indoor
+Class: 68 (microwave)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_4.jpg
+Prompt:
+  Add a microwave to this indoor photo. Place it in the foreground of the image. The microwave should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The microwave must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_5 ====
+Scene: indoor
+Class: 78 (hair drier)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_5.jpg
+Prompt:
+  Add a hair drier to this indoor photo. Place it in the foreground of the image. The hair drier should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The hair drier must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_6 ====
+Scene: indoor
+Class: 24 (backpack)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_6.jpg
+Prompt:
+  Add a backpack to this indoor photo. Place it in the lower-right area of the image. The backpack should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The backpack must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_7 ====
+Scene: indoor
+Class: 39 (bottle)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_7.jpg
+Prompt:
+  Add a bottle to this indoor photo. Place it in the lower-left area of the image. The bottle should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The bottle must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_8 ====
+Scene: indoor
+Class: 58 (potted plant)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_8.jpg
+Prompt:
+  Add a potted plant to this indoor photo. Place it in the right side of the image. The potted plant should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The potted plant must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_9 ====
+Scene: indoor
+Class: 70 (toaster)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_9.jpg
+Prompt:
+  Add a toaster to this indoor photo. Place it in the lower-left area of the image. The toaster should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The toaster must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_10 ====
+Scene: indoor
+Class: 16 (dog)
+Images:
+  C:\Users\user\Desktop\dataset\indoor\720p\INDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\indoor\1080p\INDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\indoor\2K\INDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\indoor\4K\INDOOR_FIG_10.jpg
+Prompt:
+  Add a dog to this indoor photo. Place it in the lower-right area of the image. The dog should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The dog must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+######################################################################
+# OUTDOOR  (10 images)
+######################################################################
+
+==== OUTDOOR_FIG_1 ====
+Scene: outdoor
+Class: 16 (dog)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_1.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_1.jpg
+Prompt:
+  Add a dog to this outdoor photo. Place it in the lower-right area of the image. The dog should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The dog must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_2 ====
+Scene: outdoor
+Class: 10 (fire hydrant)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_2.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_2.jpg
+Prompt:
+  Add a fire hydrant to this outdoor photo. Place it in the left side of the image. The fire hydrant should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The fire hydrant must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_3 ====
+Scene: outdoor
+Class: 58 (potted plant)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_3.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_3.jpg
+Prompt:
+  Add a potted plant to this outdoor photo. Place it in the lower-left area of the image. The potted plant should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The potted plant must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_4 ====
+Scene: outdoor
+Class: 15 (cat)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_4.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_4.jpg
+Prompt:
+  Add a cat to this outdoor photo. Place it in the left side of the image. The cat should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The cat must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_5 ====
+Scene: outdoor
+Class: 26 (handbag)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_5.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_5.jpg
+Prompt:
+  Add a handbag to this outdoor photo. Place it in the lower-right area of the image. The handbag should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The handbag must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_6 ====
+Scene: outdoor
+Class: 67 (cell phone)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_6.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_6.jpg
+Prompt:
+  Add a cell phone to this outdoor photo. Place it in the center of the image. The cell phone should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The cell phone must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_7 ====
+Scene: outdoor
+Class: 41 (cup)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_7.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_7.jpg
+Prompt:
+  Add a cup to this outdoor photo. Place it in the foreground of the image. The cup should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The cup must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_8 ====
+Scene: outdoor
+Class: 12 (parking meter)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_8.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_8.jpg
+Prompt:
+  Add a parking meter to this outdoor photo. Place it in the lower-right area of the image. The parking meter should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The parking meter must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_9 ====
+Scene: outdoor
+Class: 9 (traffic light)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_9.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_9.jpg
+Prompt:
+  Add a traffic light to this outdoor photo. Place it in the center of the image. The traffic light should be medium-sized, roughly 10-25% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The traffic light must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_10 ====
+Scene: outdoor
+Class: 39 (bottle)
+Images:
+  C:\Users\user\Desktop\dataset\outdoor\720p\OUTDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\outdoor\1080p\OUTDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\outdoor\2K\OUTDOOR_FIG_10.jpg
+  C:\Users\user\Desktop\dataset\outdoor\4K\OUTDOOR_FIG_10.jpg
+Prompt:
+  Add a bottle to this outdoor photo. Place it in the lower-right area of the image. The bottle should be small, roughly 5-10% of the image width, with a realistic scale relative to the surroundings. Match the scene's lighting, shadows, perspective, color tones and image quality so it looks like a natural part of the original photo. The bottle must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
