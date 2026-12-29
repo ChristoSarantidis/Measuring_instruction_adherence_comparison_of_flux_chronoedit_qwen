@@ -3,8 +3,8 @@ from PIL import Image, ImageOps
 
 # Source folders
 SOURCE_DIRS = [
-    r"PATH",
-    r"PATH",
+    r"[YOUR_PATH]",
+    r"[YOUR_PATH]",
 ]
 
 # Target resolutions (width, height) for landscape images
