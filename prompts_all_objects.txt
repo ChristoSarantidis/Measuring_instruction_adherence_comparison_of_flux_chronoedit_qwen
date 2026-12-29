@@ -1,0 +1,452 @@
+AI MULTI-OBJECT INSERTION PROMPTS
+Generated: 2026-10-08 18:59:54
+Base folder: [YOUR_PATH]
+Each prompt applies to all resolution versions listed under it.
+
+######################################################################
+# INDOOR  (10 images)
+######################################################################
+
+==== INDOOR_FIG_1 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_1.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_1.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_1.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_1.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, left (centered around x=30%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - foreground, far left (centered around x=10%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_2 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_2.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_2.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_2.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_2.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - foreground, far right (centered around x=90%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, center (centered around x=50%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - background, far right (centered around x=90%, y=55% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - background, right (centered around x=70%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_3 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_3.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_3.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_3.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_3.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, far right (centered around x=90%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - background, far right (centered around x=90%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, far left (centered around x=10%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_4 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_4.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_4.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_4.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_4.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, far right (centered around x=90%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, right (centered around x=70%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_5 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_5.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_5.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_5.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_5.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - background, far right (centered around x=90%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - background, far left (centered around x=10%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - background, right (centered around x=70%, y=55% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - foreground, center (centered around x=50%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, far right (centered around x=90%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_6 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_6.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_6.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_6.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_6.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, far left (centered around x=10%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - foreground, center (centered around x=50%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, right (centered around x=70%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_7 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_7.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_7.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_7.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_7.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, left (centered around x=30%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - foreground, right (centered around x=70%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - foreground, far right (centered around x=90%, y=80% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, far right (centered around x=90%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, far left (centered around x=10%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_8 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_8.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_8.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_8.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_8.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - foreground, right (centered around x=70%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - foreground, left (centered around x=30%, y=80% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_9 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_9.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_9.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_9.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_9.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - foreground, far left (centered around x=10%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, far right (centered around x=90%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - foreground, left (centered around x=30%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== INDOOR_FIG_10 ====
+Scene: indoor
+Classes: 57 (couch), 59 (bed), 61 (toilet), 62 (tv), 68 (microwave), 69 (oven), 70 (toaster), 71 (sink), 72 (refrigerator), 78 (hair drier)
+Images:
+  [YOUR_PATH]\indoor\720p\INDOOR_FIG_10.jpg
+  [YOUR_PATH]\indoor\1080p\INDOOR_FIG_10.jpg
+  [YOUR_PATH]\indoor\2K\INDOOR_FIG_10.jpg
+  [YOUR_PATH]\indoor\4K\INDOOR_FIG_10.jpg
+Prompt:
+  Add the following 10 objects to this indoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A couch - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. A bed - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  3. A toilet - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A tv - foreground, left (centered around x=30%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  5. A microwave - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  6. An oven - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  7. A toaster - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  8. A sink - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  9. A refrigerator - foreground, far right (centered around x=90%, y=80% of the image) - large, roughly 12-20% of the image width.
+  10. A hair drier - background, far right (centered around x=90%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+######################################################################
+# OUTDOOR  (10 images)
+######################################################################
+
+==== OUTDOOR_FIG_1 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_1.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_1.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_1.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_1.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - foreground, far right (centered around x=90%, y=80% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, left (centered around x=30%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, far right (centered around x=90%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - background, far left (centered around x=10%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, left (centered around x=30%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_2 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_2.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_2.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_2.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_2.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, right (centered around x=70%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - foreground, left (centered around x=30%, y=80% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - background, left (centered around x=30%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_3 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_3.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_3.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_3.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_3.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, far left (centered around x=10%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, left (centered around x=30%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, far right (centered around x=90%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_4 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_4.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_4.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_4.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_4.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A train - foreground, far right (centered around x=90%, y=80% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, center (centered around x=50%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, center (centered around x=50%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - foreground, far left (centered around x=10%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_5 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_5.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_5.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_5.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_5.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - foreground, center (centered around x=50%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_6 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_6.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_6.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_6.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_6.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, far left (centered around x=10%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, left (centered around x=30%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - background, far right (centered around x=90%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_7 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_7.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_7.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_7.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_7.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, right (centered around x=70%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, left (centered around x=30%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - foreground, far left (centered around x=10%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - foreground, far right (centered around x=90%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_8 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_8.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_8.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_8.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_8.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - background, far left (centered around x=10%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - foreground, right (centered around x=70%, y=80% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - background, right (centered around x=70%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - foreground, far left (centered around x=10%, y=80% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_9 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_9.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_9.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_9.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_9.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - background, left (centered around x=30%, y=55% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  4. A train - foreground, far right (centered around x=90%, y=80% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - foreground, right (centered around x=70%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - foreground, far left (centered around x=10%, y=80% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - background, center (centered around x=50%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, right (centered around x=70%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
+
+==== OUTDOOR_FIG_10 ====
+Scene: outdoor
+Classes: 2 (car), 4 (airplane), 5 (bus), 6 (train), 7 (truck), 8 (boat), 9 (traffic light), 10 (fire hydrant), 11 (stop sign), 12 (parking meter)
+Images:
+  [YOUR_PATH]\outdoor\720p\OUTDOOR_FIG_10.jpg
+  [YOUR_PATH]\outdoor\1080p\OUTDOOR_FIG_10.jpg
+  [YOUR_PATH]\outdoor\2K\OUTDOOR_FIG_10.jpg
+  [YOUR_PATH]\outdoor\4K\OUTDOOR_FIG_10.jpg
+Prompt:
+  Add the following 10 objects to this outdoor photo. Each object must appear exactly once, at its own position, without overlapping the others:
+  1. A car - foreground, right (centered around x=70%, y=80% of the image) - large, roughly 12-20% of the image width.
+  2. An airplane - in the sky near the top of the image (centered around x=50%, y=15% of the image) - large, roughly 12-20% of the image width.
+  3. A bus - background, center (centered around x=50%, y=55% of the image) - large, roughly 12-20% of the image width.
+  4. A train - background, far right (centered around x=90%, y=55% of the image) - large, roughly 12-20% of the image width.
+  5. A truck - foreground, center (centered around x=50%, y=80% of the image) - large, roughly 12-20% of the image width.
+  6. A boat - foreground, left (centered around x=30%, y=80% of the image) - large, roughly 12-20% of the image width.
+  7. A traffic light - background, right (centered around x=70%, y=55% of the image) - medium-sized, roughly 7-12% of the image width.
+  8. A fire hydrant - background, left (centered around x=30%, y=55% of the image) - small, roughly 4-7% of the image width.
+  9. A stop sign - foreground, far right (centered around x=90%, y=80% of the image) - medium-sized, roughly 7-12% of the image width.
+  10. A parking meter - background, far left (centered around x=10%, y=55% of the image) - small, roughly 4-7% of the image width.
+  Match the scene's lighting, shadows, perspective, color tones and image quality so every object looks like a natural part of the original photo. Objects in the background should look slightly smaller than those in the foreground. Every object must be fully visible, clearly recognizable and not cut off by the image borders. Do not change, remove or move anything else in the image, and keep the original resolution and aspect ratio.
